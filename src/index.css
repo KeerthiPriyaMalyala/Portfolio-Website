@@ -1,0 +1,84 @@
+
+
+
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  background: #050505;
+}
+
+body {
+  margin: 0;
+  background: #050505 !important;
+  color: #ffffff;
+  font-family: sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  background: #050505;
+  color: #ffffff;
+}
+
+h1,
+h2,
+h3 {
+  @apply font-serif;
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 2px solid #D71920;
+  outline-offset: 3px;
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto max-w-6xl px-5 sm:px-8;
+  }
+
+  .sec {
+    @apply wrap scroll-mt-16 border-t border-white/20 py-16 md:py-24;
+    background: #050505;
+    color: #ffffff;
+  }
+
+  .h2 {
+    @apply mb-10 text-4xl md:text-6xl;
+  }
+
+  .btn {
+    @apply inline-flex min-h-[44px] items-center gap-2 border border-white px-5 font-semibold text-white transition-colors;
+    background: #050505;
+  }
+
+  .btn:hover {
+    background: #ffffff;
+    color: #050505;
+  }
+
+  .tag {
+    @apply border border-white/30 px-2 py-1 text-sm;
+  }
+
+  .link {
+    @apply underline decoration-red decoration-2 underline-offset-4 hover:text-red;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+}
